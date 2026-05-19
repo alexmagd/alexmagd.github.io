@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Squad</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #0f0f0f;
+      color: #e0e0e0;
+      line-height: 1.7;
+      padding: 0 16px 64px;
+    }
+
+    header {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 0 32px;
+      border-bottom: 1px solid #222;
+    }
+
+    .logo { font-size: 28px; font-weight: 900; color: #fff; letter-spacing: -1px; }
+    .logo span { color: #ff5c5c; }
+    header p { margin-top: 8px; color: #888; font-size: 14px; }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding-top: 40px;
+    }
+
+    h1 { font-size: 28px; font-weight: 800; color: #fff; margin-bottom: 8px; }
+    .meta { font-size: 13px; color: #666; margin-bottom: 40px; }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #fff;
+      margin: 40px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #222;
+    }
+
+    p { margin-bottom: 14px; color: #bbb; font-size: 15px; }
+    ul { margin: 0 0 14px 20px; color: #bbb; font-size: 15px; }
+    ul li { margin-bottom: 6px; }
+
+    a { color: #ff5c5c; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .badge {
+      display: inline-block;
+      background: #1a1a1a;
+      border: 1px solid #333;
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: 12px;
+      color: #888;
+      margin-right: 6px;
+    }
+
+    .card {
+      background: #161616;
+      border: 1px solid #2a2a2a;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin: 16px 0;
+    }
+
+    .card h3 { font-size: 15px; font-weight: 700; color: #fff; margin-bottom: 6px; }
+    .card p { margin: 0; font-size: 14px; }
+
+    footer {
+      max-width: 720px;
+      margin: 64px auto 0;
+      padding-top: 24px;
+      border-top: 1px solid #1e1e1e;
+      color: #444;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Squad<span>.</span></div>
+  <p>The party game for groups</p>
+</header>
+
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Last updated: May 19, 2025</p>
+
+  <p>
+    This Privacy Policy explains how the Squad mobile application ("App", "we", "us") handles
+    information when you use it. Squad is a local party game and does not require you to create
+    an account or provide any personal information to play.
+  </p>
+
+  <h2>1. Information We Collect</h2>
+
+  <p>Squad itself does not collect, store, or transmit any personally identifiable information to our servers. However, certain third-party SDKs integrated into the App may collect data as described below.</p>
+
+  <div class="card">
+    <h3>Google AdMob <span class="badge">Free tier only</span></h3>
+    <p>
+      Free users see interstitial ads served by Google AdMob. AdMob may collect your device's
+      Advertising ID, IP address, and general usage data to serve ads. Non-personalized ads are
+      requested by default. Users who purchase Squad Pro or Squad+ do not see ads.
+      See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>RevenueCat <span class="badge">In-app purchases</span></h3>
+    <p>
+      In-app purchases (Squad Pro, Squad+, content bundles) are processed through the App Store /
+      Google Play and managed by RevenueCat. RevenueCat may collect your device identifier and
+      purchase history to verify entitlements. No payment card data is ever handled by us or
+      RevenueCat directly.
+      See <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat's Privacy Policy</a>.
+    </p>
+  </div>
+
+  <h2>2. Data Stored on Your Device</h2>
+
+  <p>The following data is stored <strong>locally on your device only</strong> using AsyncStorage and is never transmitted to any server:</p>
+  <ul>
+    <li>Player names entered in the game lobby</li>
+    <li>Selected language preference</li>
+    <li>Game settings and purchase state cache</li>
+  </ul>
+  <p>This data remains on your device and is deleted when you uninstall the App.</p>
+
+  <h2>3. Multiplayer (Local Network)</h2>
+
+  <p>
+    The multiplayer feature works over your local Wi-Fi or hotspot network. The host device
+    runs a local WebSocket server and guest devices connect directly to it using the room code.
+    No game data is transmitted to our servers — all communication stays on your local network.
+    We do not collect or see any data exchanged during multiplayer sessions.
+  </p>
+
+  <h2>4. Children's Privacy</h2>
+
+  <p>
+    Squad is intended for users aged 13 and older. The 18+ content pack is clearly labelled and
+    requires an in-app purchase. We do not knowingly collect personal information from children
+    under 13. If you believe a child has provided us with personal information, please contact us
+    so we can delete it.
+  </p>
+
+  <h2>5. Data Sharing</h2>
+
+  <p>We do not sell, trade, or rent your personal information to third parties. Data may be shared only:</p>
+  <ul>
+    <li>With Google (AdMob) for ad serving — free users only</li>
+    <li>With RevenueCat for purchase verification — purchasers only</li>
+    <li>If required by law or to protect our legal rights</li>
+  </ul>
+
+  <h2>6. Your Rights</h2>
+
+  <p>
+    Since Squad does not collect personal data directly, most data rights (access, deletion,
+    portability) apply to the third-party services listed above. You can:
+  </p>
+  <ul>
+    <li>Reset your Advertising ID or opt out of ad personalization in your device settings</li>
+    <li>Request deletion of RevenueCat data by contacting us</li>
+    <li>Delete all local app data by uninstalling the App</li>
+  </ul>
+
+  <h2>7. Security</h2>
+
+  <p>
+    We take reasonable measures to protect information. However, since all sensitive processing
+    (payments, ads) is handled by Google and RevenueCat, please review their security practices
+    via the links above.
+  </p>
+
+  <h2>8. Changes to This Policy</h2>
+
+  <p>
+    We may update this Privacy Policy from time to time. The "Last updated" date at the top will
+    reflect any changes. Continued use of the App after changes constitutes acceptance of the
+    updated policy.
+  </p>
+
+  <h2>9. Contact Us</h2>
+
+  <p>
+    If you have any questions about this Privacy Policy, please contact us at:<br />
+    <a href="mailto:alexandrosmagdalinidis@gmail.com">alexandrosmagdalinidis@gmail.com</a>
+  </p>
+
+</main>
+
+<footer>
+  <p>&copy; 2025 Squad App. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
